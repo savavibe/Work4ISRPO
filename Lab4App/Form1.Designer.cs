@@ -5,6 +5,7 @@ partial class Form1
     private System.ComponentModel.IContainer components = null!;
     private Label lblGreeting = null!;
     private Button btnUpdate = null!;
+    private Button btnOpenForm2 = null!;
 
     protected override void Dispose(bool disposing)
     {
@@ -19,6 +20,7 @@ partial class Form1
     {
         lblGreeting = new Label();
         btnUpdate = new Button();
+        btnOpenForm2 = new Button();
         SuspendLayout();
 
         lblGreeting.AutoSize = true;
@@ -34,10 +36,18 @@ partial class Form1
         btnUpdate.UseVisualStyleBackColor = true;
         btnUpdate.Click += BtnUpdate_Click;
 
+        btnOpenForm2.Location = new Point(200, 85);
+        btnOpenForm2.Name = "btnOpenForm2";
+        btnOpenForm2.Size = new Size(160, 34);
+        btnOpenForm2.Text = "Открыть форму 2";
+        btnOpenForm2.UseVisualStyleBackColor = true;
+        btnOpenForm2.Click += BtnOpenForm2_Click;
+
         AutoScaleMode = AutoScaleMode.Font;
         ClientSize = new Size(400, 180);
         Controls.Add(lblGreeting);
         Controls.Add(btnUpdate);
+        Controls.Add(btnOpenForm2);
         Name = "Form1";
         StartPosition = FormStartPosition.CenterScreen;
         Text = "Форма 1";

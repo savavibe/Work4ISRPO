@@ -12,6 +12,12 @@ public partial class Form1 : Form
         lblGreeting.Text = GetGreetingText();
     }
 
+    private void BtnOpenForm2_Click(object? sender, EventArgs e)
+    {
+        using var form2 = new Form2();
+        form2.ShowDialog(this);
+    }
+
     private static string GetGreetingText()
     {
         return "Привет!";
