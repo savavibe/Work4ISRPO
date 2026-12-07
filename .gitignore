@@ -424,3 +424,10 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Temp and backup files
+*.tmp
+*.bak
+*.bkp
+~$*
+
