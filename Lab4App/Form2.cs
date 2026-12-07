@@ -7,6 +7,11 @@ public partial class Form2 : Form
         InitializeComponent();
     }
 
+    private void BtnSayBye_Click(object? sender, EventArgs e)
+    {
+        lblBye.Text = "Пока! До встречи!";
+    }
+
     private void BtnBack_Click(object? sender, EventArgs e)
     {
         Close();
