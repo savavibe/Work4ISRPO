@@ -20,6 +20,6 @@ public partial class Form1 : Form
 
     private static string GetGreetingText()
     {
-        return "Привет! (ветка Addfunction)";
+        return "Приветики! (ветка Addfunction)";
     }
 }
